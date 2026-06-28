@@ -1,0 +1,51 @@
+Question,Answer
+What is Python?,Python is a high-level programming language used for web development AI automation and more.
+Who developed Python?,Python was created by Guido van Rossum in 1991.
+What is AI?,AI stands for Artificial Intelligence which enables machines to mimic human intelligence.
+What is Machine Learning?,Machine Learning is a branch of AI where computers learn from data.
+What is Deep Learning?,Deep Learning is a subset of Machine Learning that uses neural networks.
+What is NLP?,Natural Language Processing helps computers understand and process human language.
+What is Data Science?,Data Science involves extracting useful insights from data using statistics and machine learning.
+What is Streamlit?,Streamlit is a Python framework used to build interactive web applications.
+What is Pandas?,Pandas is a Python library for data analysis and manipulation.
+What is NumPy?,NumPy is a Python library for numerical computations.
+What is Matplotlib?,Matplotlib is a Python library used for creating graphs and charts.
+What is Scikit-learn?,Scikit-learn is a machine learning library for Python.
+What is TensorFlow?,TensorFlow is an open-source deep learning framework developed by Google.
+What is Keras?,Keras is a high-level API used for building deep learning models.
+What is OpenCV?,OpenCV is a library for computer vision and image processing.
+What is Git?,Git is a distributed version control system.
+What is GitHub?,GitHub is a cloud platform for hosting Git repositories.
+What is a repository?,A repository is a storage location for project files and version history.
+What is a commit?,A commit records changes made to a Git repository.
+What is a branch?,A branch allows developers to work on features independently.
+What is HTML?,HTML is the standard markup language for creating web pages.
+What is CSS?,CSS is used to style HTML web pages.
+What is JavaScript?,JavaScript is a programming language used to make web pages interactive.
+What is React?,React is a JavaScript library for building user interfaces.
+What is Node.js?,Node.js allows JavaScript to run on the server.
+What is Express.js?,Express.js is a backend framework for Node.js.
+What is MongoDB?,MongoDB is a NoSQL database.
+What is SQL?,SQL is a language used to manage relational databases.
+What is MySQL?,MySQL is an open-source relational database management system.
+What is PostgreSQL?,PostgreSQL is an advanced open-source relational database.
+What is a Database?,A database is an organized collection of data.
+What is a Primary Key?,A primary key uniquely identifies each record in a table.
+What is a Foreign Key?,A foreign key links two database tables.
+What is Cloud Computing?,Cloud Computing provides computing services over the internet.
+What is AWS?,AWS stands for Amazon Web Services.
+What is Azure?,Azure is Microsoft's cloud computing platform.
+What is Docker?,Docker is a platform for developing and deploying applications in containers.
+What is Kubernetes?,Kubernetes is used for container orchestration.
+What is Linux?,Linux is an open-source operating system.
+What is an Operating System?,An operating system manages computer hardware and software resources.
+What is a Virtual Environment?,A virtual environment isolates Python project dependencies.
+How do I install Python?,Download Python from the official Python website and run the installer.
+How do I install Streamlit?,Run pip install streamlit in the terminal.
+How do I run a Streamlit app?,Use the command streamlit run app.py.
+How do I install Pandas?,Run pip install pandas.
+How do I install Scikit-learn?,Run pip install scikit-learn.
+What is TF-IDF?,TF-IDF converts text into numerical vectors based on word importance.
+What is Cosine Similarity?,Cosine Similarity measures how similar two text vectors are.
+What is FAQ Chatbot?,A FAQ Chatbot answers frequently asked questions automatically.
+What is CodeAlpha?,CodeAlpha provides internships and project-based learning opportunities.
